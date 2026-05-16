@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chilangos | Auténtico Sabor en Dublín</title>
+    <!-- Cargamos Tailwind CSS directamente desde el CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-zinc-950 text-zinc-50 font-sans selection:bg-orange-500 selection:text-white antialiased">
+
+    <!-- NAVEGACIÓN -->
+    <nav class="fixed w-full z-50 bg-zinc-950/80 backdrop-blur-md border-b border-zinc-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <!-- Icono Utensilios -->
+                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-orange-500"><path d="m16 2-2.3 2.3a3 3 0 0 0 0 4.2l1.8 1.8a3 3 0 0 0 4.2 0L22 8"/><path d="M15 15 3.3 3.3a4.2 4.2 0 0 0 0 6l7.3 7.3c.7.7 2 .7 2.8 0L15 15Zm0 0 7 7"/><path d="m2.1 21.8 6.4-6.3"/><path d="m19 5-7 7"/></svg>
+                <span class="text-2xl font-black tracking-tighter uppercase text-white">Chilangos</span>
+            </div>
+            <div class="hidden md:flex gap-8 text-sm font-medium text-zinc-300">
+                <a href="#about" class="hover:text-orange-500 transition-colors">Nuestra Historia</a>
+                <a href="#menu" class="hover:text-orange-500 transition-colors">La Carta</a>
+                <a href="#location" class="hover:text-orange-500 transition-colors">Ubicación</a>
+            </div>
+            <button class="bg-orange-500 hover:bg-orange-600 text-white px-6 py-2 rounded-full font-bold transition-all hover:scale-105 active:scale-95">
+                Pedir Ahora
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&q=80" alt="Fondo de tacos" class="w-full h-full object-cover opacity-20" />
+            <div class="absolute inset-0 bg-gradient-to-b from-zinc-950/50 via-zinc-950/80 to-zinc-950"></div>
+        </div>
+        
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <span class="inline-block py-1 px-3 rounded-full bg-orange-500/10 text-orange-400 font-semibold text-sm mb-6 border border-orange-500/20">
+                Operando desde Rialto Bridge Café
+            </span>
+            <h1 class="text-5xl md:text-7xl font-black mb-6 leading-tight">
+                Auténtico Sabor <br class="hidden md:block"/>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-emerald-500">
+                    Chilango en Dublín
+                </span>
+            </h1>
+            <p class="text-lg md:text-xl text-zinc-400 max-w-2xl mx-auto mb-10">
+                Antojitos callejeros y recetas originales de la Ciudad de México. Ingredientes frescos, sazón inconfundible y la verdadera experiencia urbana.
+            </p>
+            <a href="#menu" class="group bg-white text-zinc-950 px-8 py-4 rounded-full font-bold text-lg inline-flex items-center gap-2 hover:bg-zinc-200 transition-all">
+                Ver Menú Completo
+                <!-- Icono Chevron -->
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="group-hover:translate-x-1 transition-transform"><path d="m9 18 6-6-6-6"/></svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="py-20 bg-zinc-900 border-y border-zinc-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">No somos un restaurante Tex-Mex más.</h2>
+                    <p class="text-zinc-400 mb-4 leading-relaxed">
+                        Nacimos en las calles de la Ciudad de México y trajimos con nosotros los sabores que definen nuestra cultura. Nos enorgullece ser chilangos y queremos que cada bocado te transporte directamente a nuestra tierra.
+                    </p>
+                    <p class="text-zinc-400 leading-relaxed">
+                        Actualmente cocinamos con pasión desde las instalaciones del Rialto Bridge Café, ofreciendo un menú enfocado en la calidad, la autenticidad y ese toque picante que hace falta en la ciudad.
+                    </p>
+                </div>
+                <div class="bg-zinc-800 rounded-2xl aspect-square md:aspect-video overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1504159506876-f8338247a14a?auto=format&fit=crop&q=80" alt="Preparando comida" class="w-full h-full object-cover opacity-70 hover:opacity-100 transition-opacity duration-500" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MENU HIGHLIGHTS -->
+    <section id="menu" class="py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-black mb-4">Los Clásicos del Barrio</h2>
+                <p class="text-zinc-400">Una pequeña muestra de lo que preparamos hoy.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Item 1 -->
+                <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-6 hover:border-orange-500/50 transition-colors group">
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="text-xl font-bold group-hover:text-orange-400 transition-colors">Tacos al Pastor</h3>
+                        <span class="text-emerald-400 font-bold">€12.50</span>
+                    </div>
+                    <p class="text-zinc-400 text-sm leading-relaxed mb-4">Cerdo marinado con achiote, piña asada, cilantro fresco y cebolla sobre tortilla de maíz.</p>
+                    <span class="text-xs font-bold uppercase tracking-wider text-orange-500 bg-orange-500/10 px-2 py-1 rounded">Más Pedido</span>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-6 hover:border-orange-500/50 transition-colors group">
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="text-xl font-bold group-hover:text-orange-400 transition-colors">Quesadilla de Birria</h3>
+                        <span class="text-emerald-400 font-bold">€14.00</span>
+                    </div>
+                    <p class="text-zinc-400 text-sm leading-relaxed mb-4">Tortilla crujiente rellena de ternera estofada a fuego lento y queso fundido, con su consomé.</p>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-6 hover:border-orange-500/50 transition-colors group">
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="text-xl font-bold group-hover:text-orange-400 transition-colors">Chilangos Chelada</h3>
+                        <span class="text-emerald-400 font-bold">€8.50</span>
+                    </div>
+                    <p class="text-zinc-400 text-sm leading-relaxed mb-4">Cóctel de cerveza mexicana con nuestro característico borde de tamarindo especiado y limón.</p>
+                    <span class="text-xs font-bold uppercase tracking-wider text-orange-500 bg-orange-500/10 px-2 py-1 rounded">Más Pedido</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER & LOCATION -->
+    <footer id="location" class="bg-zinc-950 border-t border-zinc-900 pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-12 mb-16">
+                <div>
+                    <div class="flex items-center gap-2 mb-6">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-orange-500"><path d="m16 2-2.3 2.3a3 3 0 0 0 0 4.2l1.8 1.8a3 3 0 0 0 4.2 0L22 8"/><path d="M15 15 3.3 3.3a4.2 4.2 0 0 0 0 6l7.3 7.3c.7.7 2 .7 2.8 0L15 15Zm0 0 7 7"/><path d="m2.1 21.8 6.4-6.3"/><path d="m19 5-7 7"/></svg>
+                        <span class="text-xl font-black uppercase">Chilangos</span>
+                    </div>
+                    <p class="text-zinc-500 text-sm">Traemos el verdadero street food de CDMX a la capital irlandesa. Sin atajos, puro sabor.</p>
+                </div>
+                
+                <div>
+                    <h4 class="text-white font-bold mb-6">Visítanos</h4>
+                    <ul class="space-y-4 text-zinc-400 text-sm">
+                        <li class="flex items-start gap-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-orange-500 shrink-0"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+                            <span>568 South Circular Road, Rialto, Dublin 8</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-emerald-500 shrink-0"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                            <span>Miércoles a Domingo - Servicio de Tarde/Noche</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold mb-6">Síguenos</h4>
+                    <a href="#" class="flex items-center gap-3 text-zinc-400 hover:text-orange-500 transition-colors w-fit">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                        <span>@chilangosie</span>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="border-t border-zinc-900 pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-zinc-600">
+                <p>© 2026 Chilangos Dublin. Todos los derechos reservados.</p>
+                <p>Diseñado y desarrollado profesionalmente.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
